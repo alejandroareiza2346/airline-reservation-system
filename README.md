@@ -1,4 +1,5 @@
-# airline-landing
+# Airline reservation system
+
 **Engineering Lead: Alejandro Areiza Alzate**
 **Technical Domain: Full-Stack Web Engineering / REST API Development / Cloud Deployment**
 
